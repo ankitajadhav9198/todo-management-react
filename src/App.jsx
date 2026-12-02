@@ -26,7 +26,6 @@ function App() {
 
   const todosPerPage = 10;
 
-  // Fetch todos when application loads
   useEffect(() => {
     const fetchTodos = async () => {
       try {
@@ -44,13 +43,11 @@ function App() {
     fetchTodos();
   }, []);
 
-  // Handle search
   const handleSearch = useCallback((value) => {
     setSearchTerm(value.toLowerCase());
     setCurrentPage(1);
   }, []);
 
-  // Filter todos by title
   const filteredTodos = todos.filter((todo) =>
     todo.title.toLowerCase().includes(searchTerm)
   );
@@ -67,7 +64,6 @@ function App() {
     startIndex + todosPerPage
   );
 
-  // Create or update todo
   
 const handleSubmit = async (todoData) => {
   try {
@@ -119,13 +115,11 @@ const handleSubmit = async (todoData) => {
           isLocal: true,
         };
 
-        // Add new todo at the end of the list
         setTodos((prevTodos) => [
           ...prevTodos,
           newTodoWithId,
         ]);
 
-        // Navigate to the last page
         const newTotalRecords = todos.length + 1;
 
         setCurrentPage(
