@@ -1,0 +1,290 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 35px 25px;
+  font-family: Arial, sans-serif;
+  color: #263445;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.app-header h1 {
+  font-size: 30px;
+  margin: 0 0 8px;
+  color: #1e293b;
+}
+
+.app-header p {
+  color: #64748b;
+  margin: 0;
+}
+
+.total-count {
+  background: #eaf1ff;
+  color: #2563eb;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.form-section,
+.list-section {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+  font-size: 20px;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.todo-form {
+  display: flex;
+  align-items: end;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.form-group {
+  flex: 1;
+  min-width: 220px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 9px;
+  font-weight: 600;
+}
+
+.form-group input,
+.search-container input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 14px;
+  outline: none;
+}
+
+.form-group input:focus,
+.search-container input:focus {
+  border-color: #2563eb;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 12px;
+  cursor: pointer;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.primary-btn,
+.edit-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.secondary-btn {
+  background: #64748b;
+  color: white;
+}
+
+.delete-btn {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.search-container {
+  display: flex;
+  gap: 10px;
+  width: 350px;
+}
+
+.search-container button {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.todo-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.todo-table th {
+  background: #f1f5f9;
+  padding: 15px;
+  color: #475569;
+  font-size: 14px;
+}
+
+.todo-table td {
+  padding: 15px;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 14px;
+}
+
+.todo-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.completed {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.pending {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.empty-message {
+  text-align: center;
+  padding: 30px !important;
+  color: #64748b;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 25px;
+}
+
+.pagination button {
+  background: #f1f5f9;
+  color: #334155;
+}
+
+.pagination button.active-page {
+  background: #2563eb;
+  color: white;
+}
+
+.page-info {
+  margin-left: 10px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.record-info {
+  text-align: right;
+  color: #64748b;
+  font-size: 13px;
+  margin-top: 18px;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  color: #2563eb;
+  font-weight: bold;
+}
+
+.error,
+.error-message {
+  color: #dc2626;
+}
+
+.error {
+  display: block;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.error-message {
+  background: #fee2e2;
+  padding: 12px;
+  border-radius: 7px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .app-container {
+    padding: 20px 12px;
+  }
+
+  .app-header,
+  .list-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-container {
+    width: 100%;
+  }
+
+  .todo-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .checkbox-label {
+    padding-bottom: 0;
+  }
+
+  .form-actions {
+    flex-wrap: wrap;
+  }
+}
